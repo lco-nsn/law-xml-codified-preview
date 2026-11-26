@@ -49,7 +49,7 @@
     <heading>ENACTMENT OF CHAPTER CMP.3 OF THE LCOTCL</heading>
     <text>Chapter CMP.3 of the Lac Courte Oreilles Tribal Code of Law is enacted as follows:</text>
     <container>
-      <codify:insert doc="Lac Courte Oreilles Tribal Code of Law" path="CMP" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|CMP.3.1.010|annos"/>
+      <codify:insert doc="Lac Courte Oreilles Tribal Code of Law" path="CMP" after="CMP.2" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|CMP.3.1.010|annos"/>
       <prefix>Chapter</prefix>
       <num>CMP.3</num>
       <heading>Contracts Code of the Lac Courte Oreilles Band of Lake Superior Chippewa Indians</heading>
