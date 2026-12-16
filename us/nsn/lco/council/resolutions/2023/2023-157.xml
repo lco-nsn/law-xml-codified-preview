@@ -53,7 +53,7 @@
     <num>3.</num>
     <text>Amend <cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.015|(f)">PRP.7.3.015(f)</cite> as follows: Regular meetings of the Board shall be held monthly on the third Wednesday of the month or at a time agreed upon by the Board and the Executive Director. Special meetings may be held at the discretion of the Chair or by request of two Commissioners or the Executive Director. Regular and Special meeting notices must be posted. Special meetings shall be limited to only the stated agenda and no regular business may be conducted.</text>
   </para>
-  <codify:replace path="|PRP.7.3.015|(f)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(f)">
+  <codify:replace path="|PRP.7.3.015|(f)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
     <para>
       <num>(f)</num>
       <text>Regular meetings of the Board shall be held monthly on the third Wednesday of the month or at a time agreed upon by the Board and the Executive Director. Special meetings may be held at the discretion of the Chair or by request of two Commissioners or the Executive Director. Regular and Special meeting notices must be posted. Special meetings shall be limited to only the stated agenda and no regular business may be conducted.</text>
@@ -110,7 +110,7 @@
       </para>
     </include>
   </para>
-  <codify:replace path="PRP.7.5.050" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.5.050">
+  <codify:replace path="PRP.7.5.050" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
     <section>
       <num>PRP.7.5.050</num>
       <text>Applicants of the Housing Authority for rental housing must meet the following requirements:</text>
@@ -193,7 +193,7 @@
       </para>
     </include>
   </para>
-  <codify:replace path="PRP.7.5.110" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.5.110">
+  <codify:replace path="PRP.7.5.110" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
     <section>
       <num>PRP.7.5.110</num>
       <text>Applications are ranked first by preference points and then by date of application and time of application pursuant to the following criteria:</text>
@@ -233,7 +233,7 @@
     <text>William Trepanier, Secretary/Treasurer</text>
     <text>Lac Courte Oreilles Tribal Governing Board</text>
   </procedural-data>
-  <codify:replace path="|PRP.7.2.010" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.2.010">
+  <codify:replace path="|PRP.7.2.010" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
     <section>
       <num>PRP.7.2.010</num>
       <heading>General Definitions</heading>

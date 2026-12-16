@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codify="https://open.law/schemas/codify" xmlns:codified="https://open.law/schemas/codified" xmlns:xi="http://www.w3.org/2001/XInclude" id="Lac Courte Oreilles Tribal Governing Board Res. No. 2026-178" codify:doc="Lac Courte Oreilles Tribal Code of Law">
+  <num>2026-178</num>
+  <heading>Amending Chapter MCC.1 Tribal Government Code of Conduct</heading>
+  <meta>
+    <effective>2026-11-24</effective>
+    <citations>
+      <citation type="res" url="./adopted/2026-178.pdf">Res. No. 2026-178</citation>
+    </citations>
+    <history>
+      <adopted>2026-11-24</adopted>
+    </history>
+  </meta>
+  <recitals>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Lac Courte Oreilles Band of Lake Superior Chippewa Indians is a federally recognized Indian tribe ("Tribe") organized pursuant to the provisions of the Indian Reorganization Act of 1934, 25 U.S.C. §5101, et seq.; and,</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Tribal Governing Board serves as the governing body of Lac Courte Oreilles Band of Lake Superior Chippewa Indians pursuant to <cite doc="Lac Courte Oreilles Constitution and By-laws" path="containers|Constitution|III|1">Article III, § 1 of the Amended Constitution and Bylaws of the Lac Courte Oreilles Band of Lake Superior Chippewa Indians</cite>; and</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>pursuant to <cite doc="Lac Courte Oreilles Constitution and By-laws" path="containers|Constitution|V|1|(n)">Article V, § 1(n) of the Amended Constitution and By-laws of the Lac Courte Oreilles Band of Lake Superior Chippewa Indians</cite>, the Tribal Governing Board is empowered to "regulate, by enactment of ordinances, the conduct of business within the territory of the band"; and</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>pursuant to <cite doc="Lac Courte Oreilles Constitution and By-laws" path="containers|Constitution|V|1|(s)">Article V, Section 1 (s) of the Amended Constitution and Bylaws of the Lac Courte Oreilles Band of Lake Superior Chippewa Indians</cite>, the Tribal Governing Board possesses certain powers, including: "To promulgate and enforce ordinances governing the conduct of members of the Lac Courte Oreilles Band of Lake Superior Chippewa Indians of Wisconsin and providing for the maintenance of law and order and the administration of justice by establishing a tribal court and defining its duties and powers."; and</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Tribal Governing Board duly enacted the Tribal Government Code of Conduct to regulate any related activities within the jurisdiction of the Tribe.</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Tribal Governing Board passed Resolution 25-215 Re-Establishing <cite doc="Lac Courte Oreilles Tribal Code of Law" path="MCC.1">Chapter MCC.1</cite> Tribal Government Code of Conduct on December 16, 2025.</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>The Tribal Governing Board now wishes to amend <cite doc="Lac Courte Oreilles Tribal Code of Law" path="MCC.1">MCC.1</cite> to allow for timekeeping the Hours of Work for the Tribal Governing Board similarly to other salaried positions which record attendance by mandating the accurate submission of any leave or absence from the standard work hours established for the Tribal Government.</text>
+    </recital>
+    <recital>
+      <conjunction>NOW THEREFORE BE IT RESOLVED,</conjunction>
+      <text>that the Tribal Governing Board hereby determines that it is in the best interest of the Tribe to amend <cite doc="Lac Courte Oreilles Tribal Code of Law" path="MCC.1">MCC.1</cite> to the following sections as are found below.</text>
+    </recital>
+    <recital>
+      <conjunction>NOW THEREFORE BE IT FINALLY RESOLVED,</conjunction>
+      <text>that the attached amendments to Title <cite doc="Lac Courte Oreilles Tribal Code of Law" path="MCC.1">MCC.1</cite> of the Lac Courte Oreilles Band of Lake Superior Chippewa Indians of the Lac Courte Oreilles Tribal Code of Law, shall be, and hereby is, amended and enacted as an ordinance of the Tribe, pursuant to <cite doc="Lac Courte Oreilles Constitution and By-laws" path="containers|Constitution|IV|3">Article IV, § 3 of the Amended Constitution and Bylaws of the Lac Courte Oreilles Band of Lake Superior Chippewa Indians</cite> as follows:</text>
+      <para>
+        <num>1.</num>
+        <text><cite doc="Lac Courte Oreilles Tribal Code of Law" path="|MCC.1.6.050">MCC.1.6.050</cite> Hours of Work is amended as follows:</text>
+        <para>
+          <num>(a)</num>
+          <text>The standard work hours for the Tribal Government shall be from 8:00 a.m. to 4:30 p.m. and each Elected Official shall accurately account for any leave time or PTO used during those hours on a weekly basis. Each Elected Official may establish their own work schedule as their official duties mandate. A written approval shall be maintained in an Elected Official's personnel file.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Each Elected Official must accurately record, sign and attest to any and all leave used by timesheet or timecard for each pay period in a timely manner. The timesheet or timecard is a legal record of all leave hours used for each Elected Official and may not be altered without consent of that Elected Official. Each Elected Official is responsible for the accuracy of their leave timesheet or timecard. No Elected Official shall knowingly enter or approve inaccurate or incorrect entries on the timecard of another Elected Official or employee or allow another Elected Official or employee to make inaccurate or incorrect entries on their own.</text>
+        </para>
+      </para>
+    </recital>
+  </recitals>
+  <codify:replace path="|MCC.1.6.050|(a)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|MCC.1.6.050|(a)">
+    <para>
+      <num>(a)</num>
+      <text>The standard work hours for the Tribal Government shall be from 8:00 a.m. to 4:30 p.m. and each Elected Official shall accurately account for any leave time or PTO used during those hours on a weekly basis. Each Elected Official may establish their own work schedule as their official duties mandate. A written approval shall be maintained in an Elected Official's personnel file.</text>
+    </para>
+  </codify:replace>
+  <codify:replace path="|MCC.1.6.050|(b)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|MCC.1.6.050|(b)">
+    <para>
+      <num>(b)</num>
+      <text>Each Elected Official must accurately record, sign and attest to any and all leave used by timesheet or timecard for each pay period in a timely manner. The timesheet or timecard is a legal record of all leave hours used for each Elected Official and may not be altered without consent of that Elected Official. Each Elected Official is responsible for the accuracy of their leave timesheet or timecard. No Elected Official shall knowingly enter or approve inaccurate or incorrect entries on the timecard of another Elected Official or employee or allow another Elected Official or employee to make inaccurate or incorrect entries on their own.</text>
+    </para>
+  </codify:replace>
+  <procedural-data>
+    <text>CERTIFICATION</text>
+    <text>I, the undersigned, as Secretary/Treasurer of the Lac Courte Oreilles Tribal Governing Board, hereby certify that the Tribal Governing Board is composed of seven (7) members, of whom 6 being present, constituted a quorum at a meeting thereof, duly called, convened, and held on this 24th day of November, 2026, that the foregoing Resolution was duly adopted at said meeting by an affirmative vote of 5 members, 0 against, 0 abstaining, and that said Resolution is a lawful act of the Tribe.</text>
+    <text>___________________________________</text>
+    <text>Michelle Beaudin, Secretary/Treasurer</text>
+    <text>Lac Courte Oreilles Tribal Governing Board</text>
+  </procedural-data>
+</document>

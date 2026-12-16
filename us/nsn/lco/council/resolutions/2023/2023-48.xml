@@ -46,7 +46,7 @@
         <text>There shall be an Executive Director for the Housing Authority with the duties and responsibilities as detailed in the Executive Director job description and detailed in this Chapter. The Executive Director shall report to and take direction from the Board of Commissioners, its offers and the Tribal Governing Board in that order. In the event of a conflict of instruction, the Executive Director may present the issue to the full Tribal Governing Board.</text>
       </para>
     </include>
-    <codify:replace path="|PRP.7.3.010" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.010">
+    <codify:replace path="|PRP.7.3.010" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
       <section>
         <num>PRP.7.3.010</num>
         <heading>Housing Authority</heading>
@@ -163,7 +163,7 @@
     <text>Amend <cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.010|(a)">PRP.7.3.010 (a)</cite> Housing Authority as follows:</text>
     <include>
       <para>
-        <codify:replace path="|PRP.7.3.010|(a)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.010|(a)"/>
+        <codify:replace path="|PRP.7.3.010|(a)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(a)</num>
         <text>The Tribal Governing Board shall appoint a Board of Commissioners who will be responsible for effectuating the Housing Authority Code and the duties as defined in <cite doc="Lac Courte Oreilles Tribal Code of Law">this Chapter</cite>. The Board of Commissioners shall act independently of the Tribal Governing Board.</text>
       </para>
@@ -178,7 +178,7 @@
         <text>To enter into agreements, contracts and understandings with any governmental agency, Federal, state, tribal, or local. . . .</text>
       </para>
     </include>
-    <codify:replace path="|PRP.7.3.010|(f)|(2)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.010|(f)|(2)">
+    <codify:replace path="|PRP.7.3.010|(f)|(2)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
       <para>
         <num>(2)</num>
         <text>To enter into agreements, contracts and understandings with any governmental agency, Federal, state, tribal, or local (including the Tribal Governing Board) or with any person, partnership, corporation or Indian tribe; and to agree to any conditions attached to Federal financial assistance.</text>
@@ -194,7 +194,7 @@
         <text>The Board of Commissioners shall be composed of seven (7) persons, all whom must be enrolled members of the tribe.</text>
       </para>
     </include>
-    <codify:replace path="|PRP.7.3.015|(a)|(1)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(a)|(1)">
+    <codify:replace path="|PRP.7.3.015|(a)|(1)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
       <para>
         <num>(1)</num>
         <text>The Board of Commissioners shall be composed of seven (7) persons, all whom must be enrolled members of the tribe. In no case shall a sitting Tribal Governing Board member, or an employee of the Housing Authority be appointed as a Board Member. No individual Commissioner, regardless of position, acting alone and without Board of Commissioner approval is empowered or authorized to take any action or make any public statement regarding the Housing Authority or Board of Commissioners' positions on any matter.</text>
@@ -206,7 +206,7 @@
     <text>Amend <cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.015|(a)|(2)">Section PRP.7.3.015(a)(2)</cite> as follows:</text>
     <include>
       <para>
-        <codify:replace path="|PRP.7.3.015|(a)|(2)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(a)|(2)"/>
+        <codify:replace path="|PRP.7.3.015|(a)|(2)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(2)</num>
         <text>The Tribal Governing Board shall appoint the Chair of the Board. The Board of Commissioners shall elect from amongst itself a Vice-Chair, and a Secretary. In the absence of the Chair, the Vice-Chair shall preside; and in the absence of both the Chair and the Vice-Chair, the Secretary shall preside if a quorum is met.</text>
       </para>
@@ -229,19 +229,19 @@
         <text>The Commissioner shall be appointed…Formal notification by the Tribal Governing Board as to the appointment or reappointment of any Commissioner shall be…</text>
       </para>
     </include>
-    <codify:replace path="|PRP.7.3.015|(a)|(3)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(a)|(3)">
+    <codify:replace path="|PRP.7.3.015|(a)|(3)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
       <para>
         <num>(3)</num>
         <text>Any Commissioner may be removed by formal action of the Tribal Governing Board for cause.</text>
       </para>
     </codify:replace>
-    <codify:replace path="|PRP.7.3.015|(a)|(4)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(a)|(4)">
+    <codify:replace path="|PRP.7.3.015|(a)|(4)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
       <para>
         <num>(4)</num>
         <text>The Tribal Governing Board will fill Commissioner vacancies as soon as reasonably possible.</text>
       </para>
     </codify:replace>
-    <codify:replace path="|PRP.7.3.015|(a)|(5)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(a)|(5)">
+    <codify:replace path="|PRP.7.3.015|(a)|(5)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
       <para>
         <num>(5)</num>
         <text>The Commissioner shall be appointed, and may be reappointed, by the Tribal Governing Board. Formal notification by the Tribal Governing Board as to the appointment or reappointment of any Commissioner shall be conclusive evidence of the due and proper appointment.</text>
@@ -257,7 +257,7 @@
         <text>The term of office for each Commissioner…Each Commissioner shall hold office…</text>
       </para>
     </include>
-    <codify:replace path="|PRP.7.3.015|(b)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(b)">
+    <codify:replace path="|PRP.7.3.015|(b)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
       <para>
         <num>(b)</num>
         <text>The term of office for each Commissioner shall be two (2) years and staggered, except that in the case of prior vacancy, an appointment shall be only for the length of the unexpired term. Each Commissioner shall hold office until his or her successor has been appointed. All expirations shall occur on September 30th of each year and all appointments shall commence on October 1st of each year.</text>
@@ -269,7 +269,7 @@
     <text>Amend <cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.015|(c)">Section PRP.7.3.015(c)</cite> as follows:</text>
     <include>
       <para>
-        <codify:replace path="|PRP.7.3.015|(c)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(c)"/>
+        <codify:replace path="|PRP.7.3.015|(c)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(c)</num>
         <text>Commissioner shall receive compensation for their services including travel and training expenses incurred in the discharge of their duties. Such compensation rates shall be determined and approved by official action of the Tribal Governing Board. Any travel and training compensation shall be reviewed by the Executive Director for budgetary concerns.</text>
       </para>
@@ -280,7 +280,7 @@
     <text>Amend <cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.015|(d)">Section PRP.7.3.015(d)</cite> as follows:</text>
     <include>
       <para>
-        <codify:replace path="|PRP.7.3.015|(d)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(d)"/>
+        <codify:replace path="|PRP.7.3.015|(d)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(d)</num>
         <text>A majority of the Commissioners shall constitute a quorum for any regularly scheduled Board meetings. A regularly scheduled meeting with less than a quorum may be held but no action shall be taken.</text>
       </para>
@@ -291,7 +291,7 @@
     <text>Amend <cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.015|(e)">Section PRP.7.3.015(e)</cite> as follows:</text>
     <include>
       <para>
-        <codify:replace path="|PRP.7.3.015|(e)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(e)"/>
+        <codify:replace path="|PRP.7.3.015|(e)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(e)</num>
         <text>The Secretary shall be responsible for the minutes of regular and special Board meetings. The Secretary shall keep complete and accurate records of all meetings of the Board.</text>
       </para>
@@ -300,7 +300,7 @@
   <section>
     <num>11</num>
     <text>Replace the term "Chairperson"  with "Chair" in <cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.015|(f)">Section PRP.7.3.015(f)</cite>.</text>
-    <codify:replace path="|PRP.7.3.015|(f)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(f)">
+    <codify:replace path="|PRP.7.3.015|(f)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
       <para>
         <num>(f)</num>
         <text>Regular meetings of the Board shall be held monthly on the third Wednesday of the month or at a time agreed upon by the Board and the Executive Director. Special meetings may be held at the discretion of the Chair or by request of two Commissioners. Regular and Special meetings notices must be posted. Special meetings shall be limited to only the stated agenda and no regular business may be conducted.</text>
@@ -310,16 +310,16 @@
   <section>
     <num>12</num>
     <text>Add and Redesignate <cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.015|(f)">Section PRP.7.3.015(f)</cite> as <cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.015|(g)">PRP.7.3.015(g)</cite> and <cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.015|(g)">PRP.7.3.015(g)</cite> shall read as follows:</text>
-    <codify:remove path="|PRP.7.3.015|(g)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015"/>
-    <codify:remove path="|PRP.7.3.015|(h)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015"/>
+    <codify:remove path="|PRP.7.3.015|(g)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
+    <codify:remove path="|PRP.7.3.015|(h)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
     <include>
       <para>
-        <codify:insert path="|PRP.7.3.015" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(g)"/>
+        <codify:insert path="|PRP.7.3.015" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(g)</num>
         <text>The Chair of the Commissioner in conjunction with the Executive director, shall be responsible for the posting of Notices and Meetings and distribution of Agendas. The Executive Director shall have the duty for scheduling and room reservations for all meetings.</text>
       </para>
     </include>
-    <codify:insert path="|PRP.7.3.015" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(h)">
+    <codify:insert path="|PRP.7.3.015" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
       <para>
         <num>(h)</num>
         <text>The Board of Commissioners shall submit the following reports to the Tribal Governing Board;</text>
@@ -369,7 +369,7 @@
         </para>
       </para>
     </codify:insert>
-    <codify:insert path="|PRP.7.3.015" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(i)">
+    <codify:insert path="|PRP.7.3.015" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
       <para>
         <num>(i)</num>
         <text>The annual Indian Housing Plan (IHP) and related budgets submitted to HUD must be approved by the Tribal Governing Board as well as any other operating budgets of the Housing Authority.</text>
@@ -385,7 +385,7 @@
         <text>The Executive Director shall submit the following reports to the Board of Commissioners:</text>
       </para>
     </include>
-    <codify:find-replace path="|PRP.7.3.015|(h)" count="1" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(h)">
+    <codify:find-replace path="|PRP.7.3.015|(h)" count="1" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
       <find>The Board of Commissioners</find>
       <replace>The Executive Director</replace>
     </codify:find-replace>
@@ -395,7 +395,7 @@
     <text>Add <cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.015|(j)">Section PRP.7.3.015(j)</cite> to read as follows:</text>
     <include>
       <para>
-        <codify:insert path="|PRP.7.3.015" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015|(j)"/>
+        <codify:insert path="|PRP.7.3.015" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(j)</num>
         <text>The reports, once approved by the Board of Commissioners shall be submitted to the Tribal Governing Board.</text>
       </para>
@@ -407,7 +407,7 @@
     <include>
       <text>The Executive Director shall be hired by the Tribal Governing Board and shall have the day-to-day responsibilities and duties for the operation of the Housing Authority. The Executive Director shall work in conjunction with the Board of Commissioners and the Tribal Governing Board on all matters related to the daily operations and strategic operations of the Housing Authority. The Executive Director shall have those powers as stated in <cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.030">this section</cite>:</text>
     </include>
-    <codify:find-replace path="|PRP.7.3.030" count="1" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.030">
+    <codify:find-replace path="|PRP.7.3.030" count="1" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
       <find>The Executive Director shall be hired by the Tribal Governing Board and act in an advisory capacity to the Tribal Governing Board and the Board of Commissioners and </find>
       <replace>The Executive Director shall be hired by the Tribal Governing Board and shall have the day-to-day responsibilities and duties for the operation of the Housing Authority. The Executive Director shall work in conjunction with the Board of Commissioners and the Tribal Governing Board on all matters related to the daily operations and strategic operations of the Housing Authority. The Executive Director </replace>
     </codify:find-replace>
@@ -417,42 +417,42 @@
     <text>Amend, Add, and Redesignate <cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.030|(a)|(1)">Section PRP.7.3.030(a)(1)</cite>-<cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.030|(a)|(8)">(8)</cite> as follows:</text>
     <include>
       <para>
-        <codify:replace path="|PRP.7.3.030|(a)|(1)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.030|(a)|(1)"/>
+        <codify:replace path="|PRP.7.3.030|(a)|(1)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(1)</num>
         <text>To hire, terminate, and supervise all Housing Authority staff. This duty shall primarily remain with the Executive Director but shall provide a monthly report to the Board of Commissioners, of which the Board shall review and approve such actions taken by the Executive Director.</text>
       </para>
       <para>
-        <codify:replace path="|PRP.7.3.030|(a)|(2)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.030|(a)|(2)"/>
+        <codify:replace path="|PRP.7.3.030|(a)|(2)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(2)</num>
         <text>To advise, develop, and implement, in conjunction with Board of Commissioners to address ongoing housing projects and housing services needs of enrolled members of the tribe and such other persons or entities the Housing Authority may serve.</text>
       </para>
       <para>
-        <codify:replace path="|PRP.7.3.030|(a)|(3)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.030|(a)|(3)"/>
+        <codify:replace path="|PRP.7.3.030|(a)|(3)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(3)</num>
         <text>To research and develop plans to addressing housing tenants needs/concerns and communicate them to the Board of Commissioners.</text>
       </para>
       <para>
-        <codify:replace path="|PRP.7.3.030|(a)|(4)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.030|(a)|(4)"/>
+        <codify:replace path="|PRP.7.3.030|(a)|(4)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(4)</num>
         <text>Assist in the creation and review and provide recommendations on policies governing the activities of the Housing Authority, and other such policies as requested by the Board of Commissioners or the Tribal Governing Board and to implement the same.</text>
       </para>
       <para>
-        <codify:replace path="|PRP.7.3.030|(a)|(5)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.030|(a)|(5)"/>
+        <codify:replace path="|PRP.7.3.030|(a)|(5)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(5)</num>
         <text>To develop and implement in conjunction with the Board of Commissioners a Strategic Plan to address ongoing Housing needs for the tribe, focusing on HUD requirements.</text>
       </para>
       <para>
-        <codify:replace path="|PRP.7.3.030|(a)|(6)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.030|(a)|(6)"/>
+        <codify:replace path="|PRP.7.3.030|(a)|(6)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(6)</num>
         <text>To review and provide information on the development of the annual Indian Housing Plan and the annual Performance Report.</text>
       </para>
       <para>
-        <codify:insert path="|PRP.7.3.030|(a)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.030|(a)|(7)"/>
+        <codify:insert path="|PRP.7.3.030|(a)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(7)</num>
         <text>To provide advice as directed by the Tribal Governing Board or requested by the Board of Commissioners on matters relevant to the Housing Authority and the purposes defined in <cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PRP.7.3.030|(a)|(8)">Section PRP.7.3.030(a)(8)</cite> of this ordinance.</text>
       </para>
       <para>
-        <codify:insert path="|PRP.7.3.030|(a)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.030|(a)|(8)"/>
+        <codify:insert path="|PRP.7.3.030|(a)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
         <num>(8)</num>
         <text>To run the daily operations of the Housing Authority.</text>
       </para>

@@ -1,0 +1,245 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codify="https://open.law/schemas/codify" xmlns:codified="https://open.law/schemas/codified" xmlns:xi="http://www.w3.org/2001/XInclude" id="Lac Courte Oreilles Tribal Governing Board Res. No. 2026-177" codify:doc="Lac Courte Oreilles Tribal Code of Law">
+  <num>2026-177</num>
+  <heading>Approval of Amendments to Chapter Pap.5 LCO Community Health Center Personnel Policies and Procedures of the Lac Courte Oreilles Band of Lake Superior Chippewa Indians</heading>
+  <meta>
+    <effective>2026-11-24</effective>
+    <citations>
+      <citation type="res" url="./adopted/2026-177.pdf">Res. No. 2026-177</citation>
+    </citations>
+    <history>
+      <adopted>2026-11-24</adopted>
+    </history>
+  </meta>
+  <recitals>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Lac Courte Oreilles Band of Lake Superior Chippewa Indians ("Tribe") is a federally recognized Indian tribe organized pursuant to the provisions of the Indian Reorganization Act of 1934, 25 U.S.C. § 5101, et seq.; and</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Tribal Governing Board serves as the governing body of Lac Courte Oreilles Band of Lake Superior Chippewa Indians pursuant to <cite doc="Lac Courte Oreilles Constitution and By-laws" path="containers|Constitution|III|1">Article III, § 1 </cite>of the Amended Constitution of the Lac Courte Oreilles Band of Lake Superior Chippewa Indians of Wisconsin ("LCO Constitution"); and</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text><cite doc="Lac Courte Oreilles Constitution and By-laws" path="containers|Constitution|V|1|(c)">Article V, § 1(c) of the LCO Constitution</cite> grants the Tribal Governing Board the authority to "negotiate, make and perform contracts and agreements of every description, not inconsistent with law or with any provisions of this Constitution, with any person, association, or corporation, with any county, or with the State of Wisconsin or the United States"; and</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text><cite doc="Lac Courte Oreilles Constitution and By-laws" path="containers|Constitution|V|1|(h)">Article V, § 1(h) of the LCO Constitution</cite> grants the Tribal Governing Board the authority to "engage in any business that will further the social or economic well-being of members of the Band or undertake any programs or projects designed for the economic advancement of the people"; and</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text><cite doc="Lac Courte Oreilles Constitution and By-laws" path="containers|Constitution|V|1|(n)">Article V, § 1(n) of the LCO Constitution</cite> grants the Tribal Governing Board the authority to "regulate, by enactment of ordinances, the conduct of business within the territory of the band"; and</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Tribal Governing Board previously enacted the <cite doc="Lac Courte Oreilles Tribal Code of Law" path="PAP.5">Chapter PAP.5</cite> LCO Community Health Center Personnel Policies and Procedures of the Lac Courte Oreilles Band of Lake Superior Chippewa Indians as amended ("<cite doc="Lac Courte Oreilles Tribal Code of Law" path="PAP.5">PAP.5</cite>"); and</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Tribal Governing Board determines that it is in the best interests of the Tribe to further amend the <cite doc="Lac Courte Oreilles Tribal Code of Law" path="PAP.5">PAP.5</cite> to address circumstances where certain restrictions or standards may be higher or more stringent for a position due to third-party requirements set forth in an item, including but not limited to a contract, grant, or funding agreement.</text>
+    </recital>
+    <recital>
+      <conjunction>NOW THEREFORE BE IT RESOLVED,</conjunction>
+      <text>that the Tribal Governing Board, pursuant to its Constitutional authority, hereby amends <cite doc="Lac Courte Oreilles Tribal Code of Law" path="PAP.5">Chapter PAP.5</cite> LCO Community Health Center Personnel Policies and Procedures of the Lac Courte Oreilles Band of Lake Superior Chippewa Indians.</text>
+    </recital>
+    <recital>
+      <conjunction>NOW THEREFORE BE IT FINALLY RESOLVED,</conjunction>
+      <text>the sections amended are as follows, within the attached <cite doc="Lac Courte Oreilles Tribal Code of Law" path="PAP.5">PAP.5</cite> amendments, and indicated with underlines for new language or strikethrough for deleted language:</text>
+    </recital>
+  </recitals>
+  <section>
+    <num>1</num>
+    <text><cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PAP.5.8.070|(c)">PAP.5.8.070(c)</cite> is amended by inserting a <cite doc="Lac Courte Oreilles Tribal Code of Law">subsection (1)</cite> below to provide clarification for positions that are subject to third-party requirements.</text>
+    <include>
+      <para>
+        <num>(c)</num>
+        <text>Rehabilitation and Rehiring. Any employee who has been dismissed for violation of the Tribe's Drug-Free Workplace Policy may be eligible for re-employment after 90-days with the Tribe upon proof of rehabilitation provided by an accredited treatment facility that the person has been to treatment or has successfully completed appropriate treatment and is in recovery.</text>
+        <para>
+          <num>
+            <u>(1)</u>
+          </num>
+          <text>
+            <u>Third-Party Requirement Restrictions. Rehabilitation and rehiring may be more heavily restricted and prevented outright pursuant to third-party requirements, which include but are not limited to licensing, certification, funding agreements, grants, and contracts.</u>
+          </text>
+        </para>
+      </para>
+    </include>
+  </section>
+  <section>
+    <num>2</num>
+    <text><cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PAP.5.8.080">PAP.5.8.080</cite> is amended in the opening to provide clarifying language about third-party agreements and a new <cite doc="Lac Courte Oreilles Tribal Code of Law">subsection (a)</cite> is inserted to address that higher standards by third-party agreements will be followed as required. All subsections below that are relettered.</text>
+    <include>
+      <text>All employees and applicants for employment are subject to drug and alcohol testing, including reasonable suspicion, pre-employment, and return-to-duty. Drug tests require laboratory testing as provided by the Mandatory guidelines for Federal Workplace Drug Testing Programs pursuant to 94 FR 28101, May 15, 2015 as amended, as minimum standards for the following classes of drug and correlative cutoff concentrations: Cocaine; Opiates including opium and codeine derivatives such as Oxycodone, Oxymorphone, Hydrocodone, Hydromorphone; Amphetamines and Methamphetamines including Methylenedioxyamphetamine (MDA) and Methylenedioxyethylamphetamine (MDEA); Phencyclidine (PCP). Nothing precludes the Human Resource Director, or designee, in testing for substances which are not included on this list, should the Health Director, or designee, determine it is in the best interests of the Tribe to include substances which are not listed above to ensure a drug free workplace. <u>This may include, for example, employing testing requirements LCO-CHC is bound to follow pursuant to its funding or other contractual agreements.</u> Employees are encouraged to contact the Human Resource Director, or designee, with any questions regarding drug and alcohol testing. Failure or refusal to participate in an employer-directed drug test is considered insubordination and the employee will be terminated for insubordination.</text>
+      <para>
+        <num>(a)</num>
+        <text>
+          <u>Drug and Alcohol Testing Procedures Pursuant to Third-Party Requirements. If third-party requirements, which include but are not limited to licensing, certification, funding agreements, grants, and contracts, require procedures and disciplinary outcomes that are of a higher standard than those of subsections (b)-(g) below, the third-party requirements will instead be followed and enforced.</u>
+        </text>
+      </para>
+      <para>
+        <num>
+          <s>(a)</s>
+          <u>(b)</u>
+        </num>
+        <text><u>General Drug and Alcohol Testing Procedures</u>. In cases<u>, other than instances that fall under <cite doc="Lac Courte Oreilles Tribal Code of Law">subsection (a)</cite> above,</u> where an employee is required to undergo testing for the presence of alcohol or drugs including reasonable suspicion, pre-employment, and return-to-duty the following procedures shall apply:</text>
+      </para>
+      <text><s>(b)</s><u>(c)</u> …</text>
+      <text><s>(d)</s><u>(e)</u> …</text>
+      <text><s>(e)</s><u>(f)</u> …</text>
+      <text><s>(f)</s><u>(g)</u> …</text>
+    </include>
+  </section>
+  <section>
+    <num>3</num>
+    <text><cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PAP.5.10.010">PAP.5.10.010</cite> is amended to address certification requirements for NEMT certified positions that fall outside of <cite doc="Lac Courte Oreilles Tribal Code of Law">this subchapter</cite>, and clarifying that those requirements are separate and must still be followed for those positions.</text>
+    <include>
+      <text>The purpose of <cite doc="Lac Courte Oreilles Tribal Code of Law">this subchapter</cite> is to certify employees who may operate a vehicle or travel on tribal business and to minimize Tribal exposure to liability claims resulting from vehicle accidents. <u>Nothing in this <cite doc="Lac Courte Oreilles Tribal Code of Law">Subchapter 5.10</cite> shall be deemed a limitation on the certification requirements of an employee hired to perform duties under a Tribal NEMT contract. Such employees shall be required to abide by the certification requirements of the NEMT contract, and failure to follow contractual obligations and maintain certification may be grounds for discipline up to termination.</u></text>
+    </include>
+  </section>
+  <section>
+    <num>4</num>
+    <text><cite doc="Lac Courte Oreilles Tribal Code of Law" path="|PAP.5.12.020|(c)|(12)">PAP.5.12.020(c)(12)</cite> is amended to add loss of a driver certification as grounds for disciplinary action.</text>
+    <include>
+      <para>
+        <num>(12)</num>
+        <text>Loss of driver's license <u>or driver certification</u> if required for the job.</text>
+      </para>
+    </include>
+  </section>
+  <codify:insert path="|PAP.5.8.070|(c)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PAP.5.8.070|(c)|(1)">
+    <para>
+      <num>(1)</num>
+      <text>
+        <u>Third-Party Requirement Restrictions. Rehabilitation and rehiring may be more heavily restricted and prevented outright pursuant to third-party requirements, which include but are not limited to licensing, certification, funding agreements, grants, and contracts.</u>
+      </text>
+    </para>
+  </codify:insert>
+  <codify:replace path="|PAP.5.8.080" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PAP.5.8.080">
+    <section>
+      <num>PAP.5.8.080</num>
+      <heading>Drug and Alcohol Testing Procedures</heading>
+      <text>All employees and applicants for employment are subject to drug and alcohol testing, including reasonable suspicion, pre-employment, and return-to-duty. Drug tests require laboratory testing as provided by the Mandatory guidelines for Federal Workplace Drug Testing Programs pursuant to 94 FR 28101, May 15, 2015 as amended, as minimum standards for the following classes of drug and correlative cutoff concentrations: Cocaine; Opiates including opium and codeine derivatives such as Oxycodone, Oxymorphone, Hydrocodone, Hydromorphone; Amphetamines and Methamphetamines including Methylenedioxyamphetamine (MDA) and Methylenedioxyethylamphetamine (MDEA); Phencyclidine (PCP). Nothing precludes the Human Resource Director, or designee, in testing for substances which are not included on this list, should the Health Director, or designee, determine it is in the best interests of the Tribe to include substances which are not listed above to ensure a drug free workplace. This may include, for example, employing testing requirements LCO-CHC is bound to follow pursuant to its funding or other contractual agreements. Employees are encouraged to contact the Human Resource Director, or designee, with any questions regarding drug and alcohol testing. Failure or refusal to participate in an employer-directed drug test is considered insubordination and the employee will be terminated for insubordination.</text>
+      <para>
+        <num>(a)</num>
+        <text><u>Drug and Alcohol Testing Procedures Pursuant to Third-Party Requirements</u>. If third-party requirements, which include but are not limited to licensing, certification, funding agreements, grants, and contracts, require procedures and disciplinary outcomes that are of a higher standard than those of subsections (b)-(g) below, the third-party requirements will instead be followed and enforced.</text>
+      </para>
+      <para>
+        <num>(b)</num>
+        <text><u>General Drug and Alcohol Testing Procedures</u>. In cases, other than instances that fall under <cite doc="Lac Courte Oreilles Tribal Code of Law">subsection (a)</cite> above, where an employee is required to undergo testing for the presence of alcohol or drugs including reasonable suspicion, pre-employment, and return-to-duty the following procedures shall apply:</text>
+        <para>
+          <num>(1)</num>
+          <text>LCO-CHC using a licensed laboratory of the LCO-CHC choice that conducts substance abuse testing that is deemed appropriate by the Tribal Governing Board for business purposes; i.e., screening and confirmatory testing, will take a sufficient sample to assure that confirmation testing can occur in the event of an initial positive test result. The initial cost for this testing will be incurred by the Tribe.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The laboratory evaluation of the samples will be carried out by a laboratory that is contracted with the LCO-CHC and is certified by either the College of American Pathologists or the National Institute on Drug Abuse.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>In the event of a positive test result, a confirmation test will be performed by a laboratory specified in <cite path="|PAP.5.8.080|(a)|(2)" doc="Lac Courte Oreilles Tribal Governing Board Res. No. 2026-177">Section PAP.5.8.080(a)(2)</cite> above, using the original sample (not a new sample). The confirmation test will be based on a different analytical method of higher analytical certainty.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>The employee within two (2) working days of the results must request any further confirmation testing (using the original sample) by a laboratory specified in subs. 1(a) above, in writing. Costs of confirmation testing incurred will be paid by the employee.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>The results of any drug or alcohol tests shall be kept confidential, except information shall be shared between departments as deemed necessary. All policies regarding employee personnel records shall be strictly adhered to and followed in accordance with the provisions of this Manual.</text>
+        </para>
+        <para>
+          <num>(6)</num>
+          <text>A portable breath test (PBT) conducted by a Class 1 PBT Certified person of the LCO-CHC choice that is deemed appropriate by the Tribal Governing Board for business purposes shall be utilized for alcohol testing.</text>
+        </para>
+      </para>
+      <para>
+        <num>(c)</num>
+        <text><u>Pre-Employment Testing Procedures</u>.</text>
+        <para>
+          <num>(1)</num>
+          <text>An applicant for employment will be required to undergo testing for illegal drugs and prescribed medication for which they do not have a valid prescription as a condition of employment.  If the applicant is suspected to be under the influence of alcohol at the time of their pre-employment drug screen, a PBT may be requested.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Applicants who test positive for alcohol, illegal drugs, and/or prescribed medication for which they do not have a valid prescription, shall be denied employment.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>An applicant who initially declines a drug test will be denied employment and not eligible for employment for 90 days.</text>
+        </para>
+      </para>
+      <para>
+        <num>(d)</num>
+        <text><u>Probable Cause Testing Procedures</u>.</text>
+        <para>
+          <num>(1)</num>
+          <text>Upon a finding by an employee's department head or director that there is probable cause that the employee is either under the influence of alcohol (under the influence shall mean a blood alcohol concentration of 0.02 grams of alcohol per 100 milliliters of a person's blood or while the person has 0.02 grams of alcohol per 210 liters of a person's breath) or drug abuse that is impairing the employee's ability to carry out job-related activities, the employee shall be required to be tested for the presence of drugs or alcohol pursuant to <cite path="|PAP.5.8.080|(c)|(3)" doc="Lac Courte Oreilles Tribal Governing Board Res. No. 2026-177">Section PAP.5.8.080(c)(3)</cite>, below. A finding of probable cause and directive requiring the employee to submit to testing for drugs or alcohol must be in writing signed by the employee's department head or director. The probable cause finding must be supported by evidence of specific, personal observations concerning job performance, appearance, behavior, speech, or bodily odors of the employee. If hearsay information is received, such information must be corroborated by personal observations, or observations and evaluation by the Executive Director, or designee.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Once an employee's department head or director has determined that probable cause pursuant to <cite path="|PAP.5.8.080|(c)|(1)" doc="Lac Courte Oreilles Tribal Governing Board Res. No. 2026-177">Section PAP.5.8.080(c)(1)</cite>, above exists, the employee's department head or director shall immediately contact the Human Resource Director, or designee and convey that one of his or her employees is under the influence of alcohol or a controlled substance and that such influence is impairing that employee's ability to carry out his or her job related duties.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Upon receiving contact from an employee's department head or director, the Human Resource Director, or designee shall have the employee drug tested and if alcohol related have the employee submit to a portable breath test (PBT) conducted by a Class 1 PBT Certified person as specified in <cite path="|PAP.5.8.080|(a)|(6)" doc="Lac Courte Oreilles Tribal Governing Board Res. No. 2026-177">Section PAP.5.8.080(a)(6)</cite>, above. If the employee refuses to take a test (including but not limited to a drug test, drug urine test, or PBT test) after being required to do so, the employee is thereby insubordinate and considered to be in violation of the Drug Testing Policy and shall be terminated<em>.</em></text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Upon receipt of a positive test result, the employee shall be immediately relieved of their duty station and will be subject to disciplinary action, <cite path="|PAP.5.8.080|(f)" doc="Lac Courte Oreilles Tribal Governing Board Res. No. 2026-177">Section PAP.5.8.080(f)</cite> below, and the positive test sample will be sent for a confirmation test result pursuant to <cite path="|PAP.5.8.080|(a)" doc="Lac Courte Oreilles Tribal Governing Board Res. No. 2026-177">Section PAP.5.8.080(a)</cite> above. In all cases, an employee may face legal consequences for his/her actions. Upon receipt of a positive confirmation test result pursuant to <cite path="|PAP.5.8.080|(a)" doc="Lac Courte Oreilles Tribal Governing Board Res. No. 2026-177">Section PAP.5.8.080(a)</cite> above, the employee shall be referred by the Human Resource Director, or designee to participate in the Employee Assistance Program pursuant to <cite path="|PAP.5.7.110|(a)" doc="Lac Courte Oreilles Tribal Governing Board Res. No. 2026-177">Section PAP.5.7.110(a)</cite> of this manual. Failure to comply and successfully complete an approved LCOCHC- Behavioral Health EAP treatment plan within the timeframe established in the treatment plan will result in termination.</text>
+        </para>
+      </para>
+      <para>
+        <num>(e)</num>
+        <text>[Open.]</text>
+      </para>
+      <para>
+        <num>(f)</num>
+        <text><u>Return to Duty Procedures</u>. An employee returning to duty following a chemical dependency related leave of absence must receive a release by a licensed physician stating that the reasons for the employee being placed on leave have been resolved.</text>
+      </para>
+      <para>
+        <num>(g)</num>
+        <text><u>Discipline for Drug Testing Violation</u>. In all cases, an employee may face legal consequences for his/her actions.</text>
+        <para>
+          <num>(1)</num>
+          <text>Any employee who uses (or is under the influence of) alcohol and/or drugs, possesses alcohol and/or drugs or intoxicants on Tribal property or while on duty will be subject to disciplinary action, up to and including termination as follows:</text>
+          <para>
+            <num>(A)</num>
+            <text><u>First Offense</u>: The employee will be informed of a first offense in writing and will be suspended three (3) days without pay.</text>
+          </para>
+          <para>
+            <num>(B)</num>
+            <text><u>Second Offense</u>: If a second offense occurs, the employee will be suspended five (5) days without pay. During the suspension, the employee must have a conference with the LCO-CHC's alcohol and drug counselor and undergo an assessment. If it is determined that the violation reflects a drug or alcohol abuse problem that is affecting the employee's job performance, then a plan of action will be developed by a licensed counselor and the employee. The licensed counselor will put the plan in writing and the plan will be approved for employment purposes by the employee's department head or director with final approval by the executive director. Failure to comply and successfully complete any approved LCO-CHC Behavioral Health EAP treatment plan will result in termination. Such termination shall not be subject to appeal.</text>
+          </para>
+          <para>
+            <num>(C)</num>
+            <text><u>Third Offense</u>: If a third offense occurs, the employee shall be terminated. Such termination shall not be subject to appeal.</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Any employee who refuses to take a test as established in <cite path="|PAP.5.8.080|(a)" doc="Lac Courte Oreilles Tribal Governing Board Res. No. 2026-177">Section PAP.5.8.080(a)</cite> will be considered insubordinate and will be terminated for insubordination. Such termination shall not be subject to appeal.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text><u>Rehabilitation and Rehiring</u>. Any employee who has been dismissed for violation of the Tribe's Drug Testing Policy may be eligible for re-employment after 90-days with the Tribe upon proof of rehabilitation provided by an accredited treatment facility that the person has been to treatment or has successfully completed appropriate treatment and is in recovery.</text>
+        </para>
+      </para>
+    </section>
+  </codify:replace>
+  <codify:replace path="|PAP.5.10.010|text" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PAP.5.10.010">
+    <text>The purpose of <cite doc="Lac Courte Oreilles Tribal Code of Law">this subchapter</cite> is to certify employees who may operate a vehicle or travel on tribal business and to minimize Tribal exposure to liability claims resulting from vehicle accidents. <u>Nothing in this <cite doc="Lac Courte Oreilles Tribal Code of Law">Subchapter 5.10</cite> shall be deemed a limitation on the certification requirements of an employee hired to perform duties under a Tribal NEMT contract. Such employees shall be required to abide by the certification requirements of the NEMT contract, and failure to follow contractual obligations and maintain certification may be grounds for discipline up to termination.</u></text>
+  </codify:replace>
+  <codify:replace path="|PAP.5.12.020|(c)|(12)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PAP.5.12.020|(c)|(12)">
+    <para>
+      <num>(12)</num>
+      <text>Loss of driver's license or driver certification if required for the job.</text>
+    </para>
+  </codify:replace>
+  <procedural-data>
+    <text>I, the undersigned, as Secretary/Treasurer of the Lac Courte Oreilles Tribal Governing Board, hereby certify that the Tribal Governing Board is composed of seven (7) members, of whom 6 being present, constituted a quorum at a meeting thereof, duly called, convened, and held on this 24th day of November, 2026, that the foregoing Resolution was duly adopted at said meeting by an affirmative vote of 5 members, 0 against, 0 abstaining, and that said Resolution is a lawful act of the Tribe.</text>
+    <text>___________________________________</text>
+    <text>Michelle Beaudin, Secretary/Treasurer</text>
+    <text>Lac Courte Oreilles Tribal Governing Board</text>
+  </procedural-data>
+</document>

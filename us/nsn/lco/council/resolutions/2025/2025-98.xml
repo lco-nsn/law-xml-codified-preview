@@ -88,7 +88,7 @@
       </para>
     </recital>
   </recitals>
-  <codify:replace path="|PRP.7.7.050" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.7.050">
+  <codify:replace path="|PRP.7.7.050" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
     <section>
       <num>PRP.7.7.050</num>
       <heading>Investment Policy</heading>

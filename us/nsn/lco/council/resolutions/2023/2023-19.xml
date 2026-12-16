@@ -40,7 +40,7 @@
     <text>Tweed Shuman, Secretary/Treasurer</text>
     <text>Lac Courte Oreilles Tribal Governing Board</text>
   </procedural-data>
-  <codify:replace path="PRP.7.3.010" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.010">
+  <codify:replace path="PRP.7.3.010" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
     <section>
       <num>PRP.7.3.010</num>
       <heading>Housing Authority</heading>
@@ -147,7 +147,7 @@
       </para>
     </section>
   </codify:replace>
-  <codify:insert path="PRP.7.3" after="PRP.7.3.010" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.015">
+  <codify:insert path="PRP.7.3" after="PRP.7.3.010" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
     <section>
       <num>PRP.7.3.015</num>
       <heading>Board of Commissioners.</heading>
@@ -249,7 +249,7 @@
       </para>
     </section>
   </codify:insert>
-  <codify:replace path="PRP.7.3.030" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.030">
+  <codify:replace path="PRP.7.3.030" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos">
     <section>
       <num>PRP.7.3.030</num>
       <heading>The Executive Director</heading>
@@ -296,7 +296,7 @@
       </para>
     </section>
   </codify:replace>
-  <codify:repeal path="PRP.7.3.040" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.040"/>
-  <codify:repeal path="PRP.7.3.050" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.050"/>
-  <codify:repeal path="PRP.7.3.060" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.3.060"/>
+  <codify:repeal path="PRP.7.3.040" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
+  <codify:repeal path="PRP.7.3.050" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
+  <codify:repeal path="PRP.7.3.060" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PRP.7.1.010|annos"/>
 </document>
