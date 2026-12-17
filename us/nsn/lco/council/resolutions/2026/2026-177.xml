@@ -111,9 +111,7 @@
   <codify:insert path="|PAP.5.8.070|(c)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PAP.5.8.070|(c)|(1)">
     <para>
       <num>(1)</num>
-      <text>
-        <u>Third-Party Requirement Restrictions. Rehabilitation and rehiring may be more heavily restricted and prevented outright pursuant to third-party requirements, which include but are not limited to licensing, certification, funding agreements, grants, and contracts.</u>
-      </text>
+      <text>Third-Party Requirement Restrictions. Rehabilitation and rehiring may be more heavily restricted and prevented outright pursuant to third-party requirements, which include but are not limited to licensing, certification, funding agreements, grants, and contracts.</text>
     </para>
   </codify:insert>
   <codify:replace path="|PAP.5.8.080" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PAP.5.8.080">
@@ -228,7 +226,7 @@
     </section>
   </codify:replace>
   <codify:replace path="|PAP.5.10.010|text" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PAP.5.10.010">
-    <text>The purpose of <cite doc="Lac Courte Oreilles Tribal Code of Law">this subchapter</cite> is to certify employees who may operate a vehicle or travel on tribal business and to minimize Tribal exposure to liability claims resulting from vehicle accidents. <u>Nothing in this <cite doc="Lac Courte Oreilles Tribal Code of Law">Subchapter 5.10</cite> shall be deemed a limitation on the certification requirements of an employee hired to perform duties under a Tribal NEMT contract. Such employees shall be required to abide by the certification requirements of the NEMT contract, and failure to follow contractual obligations and maintain certification may be grounds for discipline up to termination.</u></text>
+    <text>The purpose of <cite doc="Lac Courte Oreilles Tribal Code of Law">this subchapter</cite> is to certify employees who may operate a vehicle or travel on tribal business and to minimize Tribal exposure to liability claims resulting from vehicle accidents. Nothing in this <cite doc="Lac Courte Oreilles Tribal Code of Law">Subchapter 5.10</cite> shall be deemed a limitation on the certification requirements of an employee hired to perform duties under a Tribal NEMT contract. Such employees shall be required to abide by the certification requirements of the NEMT contract, and failure to follow contractual obligations and maintain certification may be grounds for discipline up to termination.</text>
   </codify:replace>
   <codify:replace path="|PAP.5.12.020|(c)|(12)" codified:doc="Lac Courte Oreilles Tribal Code of Law" codified:path="|PAP.5.12.020|(c)|(12)">
     <para>
